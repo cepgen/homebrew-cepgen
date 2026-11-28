@@ -1,11 +1,11 @@
 # Template of the Homebrew formula, rendered by .github/scripts/homebrew-formula for every release.
-# 1.4.0pre2, 1.4.0pre2, 7fd13a20ac269478e0829f82dfc97c9dac1b4bbade5854b81fe5ea90c58f55dc and cepgen/cepgen are substituted; nothing else should need to change from release to release.
+# 1.4.0pre4, 1.4.0pre4, f427c6f565cd206456ead08e0d0ccd111ee575cf0af81f3aa7ba7bcda621147a and cepgen/cepgen are substituted; nothing else should need to change from release to release.
 class Cepgen < Formula
   desc "Generic central exclusive processes event generator"
   homepage "https://github.com/cepgen/cepgen"
-  url "https://github.com/cepgen/cepgen/archive/refs/tags/1.4.0pre2.tar.gz"
-  version "1.4.0pre2"
-  sha256 "7fd13a20ac269478e0829f82dfc97c9dac1b4bbade5854b81fe5ea90c58f55dc"
+  url "https://github.com/cepgen/cepgen/archive/refs/tags/1.4.0pre4.tar.gz"
+  version "1.4.0pre4"
+  sha256 "f427c6f565cd206456ead08e0d0ccd111ee575cf0af81f3aa7ba7bcda621147a"
   license "GPL-3.0-or-later"
   head "https://github.com/cepgen/cepgen.git", branch: "main"
 
@@ -21,6 +21,7 @@ class Cepgen < Formula
     args = %W[
       -DCMAKE_BUILD_UTILS=ON
       -DCMAKE_BUILD_TESTS=OFF
+      -DCEPGEN_EXTRA_SEARCH_PATHS=#{HOMEBREW_PREFIX}/lib;#{HOMEBREW_PREFIX}/share/CepGen
       -DPython_EXECUTABLE=#{Formula["python@3.14"].opt_bin}/python3.14
     ]
     # tarballs carry no git metadata: the version is imposed by the formula
