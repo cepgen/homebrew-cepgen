@@ -1,11 +1,11 @@
 # Template of the Homebrew formula, rendered by .github/scripts/homebrew-formula for every release.
-# 1.4.0pre4, 1.4.0pre4, f427c6f565cd206456ead08e0d0ccd111ee575cf0af81f3aa7ba7bcda621147a and cepgen/cepgen are substituted; nothing else should need to change from release to release.
+# 1.4.0pre5, 1.4.0pre5, cec1485630a69f795ee9bee0a8c3e5627d6888450cdcda40778be615370f32ad and cepgen/cepgen are substituted; nothing else should need to change from release to release.
 class Cepgen < Formula
   desc "Generic central exclusive processes event generator"
   homepage "https://github.com/cepgen/cepgen"
-  url "https://github.com/cepgen/cepgen/archive/refs/tags/1.4.0pre4.tar.gz"
-  version "1.4.0pre4"
-  sha256 "f427c6f565cd206456ead08e0d0ccd111ee575cf0af81f3aa7ba7bcda621147a"
+  url "https://github.com/cepgen/cepgen/archive/refs/tags/1.4.0pre5.tar.gz"
+  version "1.4.0pre5"
+  sha256 "cec1485630a69f795ee9bee0a8c3e5627d6888450cdcda40778be615370f32ad"
   license "GPL-3.0-or-later"
   head "https://github.com/cepgen/cepgen.git", branch: "main"
 
